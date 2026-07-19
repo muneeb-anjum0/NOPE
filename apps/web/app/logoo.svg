@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">N. Logo</title>
+  <desc id="desc">Transparent logo with a bold hot pink N and a round white dot.</desc>
+  <path d="M 90.000 141.281 L 152.953 141.281 L 232.500 291.281 L 232.500 141.281 L 285.984 141.281 L 285.984 360.000 L 222.984 360.000 L 143.438 210.000 L 143.438 360.000 L 90.000 360.000 L 90.000 141.281 Z" fill="#F02A56"/>
+  <circle cx="320" cy="335" r="28" fill="#FFFFFF"/>
+</svg>
